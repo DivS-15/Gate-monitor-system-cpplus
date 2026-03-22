@@ -1,0 +1,30 @@
+# Build
+build/
+*.o
+*.out
+gate_monitor
+
+# Models
+models/*.onnx
+models/*.pt
+*.onnx
+*.pt
+
+# Output
+output/snapshots/
+
+# Environment / secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Compile commands (generated)
+compile_commands.json
